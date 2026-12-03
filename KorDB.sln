@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "KorDB", "KorDB\KorDB.csproj", "{954C5500-AC80-427A-8286-34FA163F1B74}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Debug|x64.ActiveCfg = Debug|x64
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Debug|x64.Build.0 = Debug|x64
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Release|Any CPU.Build.0 = Release|Any CPU
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Release|x64.ActiveCfg = Release|x64
+		{954C5500-AC80-427A-8286-34FA163F1B74}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E372AF02-32D7-4191-9407-DC934A52B9D7}
+	EndGlobalSection
+EndGlobal

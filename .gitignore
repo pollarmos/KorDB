@@ -1,0 +1,15 @@
+# Visual Studio machine-local files
+.vs/
+*.user
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Build and test output
+[Bb]in/
+[Oo]bj/
+[Aa]rtifacts/
+[Tt]est[Rr]esults/
+
+# KorDB local folder settings
+yaml.ini
